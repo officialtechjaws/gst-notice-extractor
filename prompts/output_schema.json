@@ -1,0 +1,115 @@
+{
+  "document": {
+    "form": "e.g. DRC-01 / ASMT-10 / DRC-07 / REG-17 / Summons / Letter",
+    "document_category": "Scrutiny | Audit | Special Audit | Pre-SCN Intimation | Show Cause Notice | Order | Recovery | Registration | Refund | Appellate | Summons | Inspection/Search | Letter/Intimation/Other",
+    "title": "string or null",
+    "section_invoked": "e.g. Section 73 of CGST Act, 2017",
+    "issuing_authority_type": "Central | State | null",
+    "issuing_office": "string or null",
+    "reference_no": "string or null",
+    "din": "string or null",
+    "date_of_issue": "DD-MM-YYYY or null",
+    "date_of_communication": "DD-MM-YYYY or null",
+    "is_signed": "true | false | null",
+    "summary_form_uploaded": "true | false | null  (DRC-01/DRC-07 summary present?)",
+    "total_pages": "number or null",
+    "source_ref": "string"
+  },
+  "taxpayer": {
+    "legal_name": "string or null",
+    "trade_name": "string or null",
+    "gstin": "string or null",
+    "address": "string or null",
+    "state": "string or null"
+  },
+  "period": {
+    "financial_years": ["YYYY-YY"],
+    "tax_period": "MMM-YYYY to MMM-YYYY or null"
+  },
+  "officer": {
+    "name": "string or null",
+    "designation": "string or null",
+    "jurisdiction": "string or null",
+    "office_address": "string or null",
+    "email": "string or null",
+    "phone": "string or null"
+  },
+  "issues": [
+    {
+      "issue_no": "number",
+      "title": "string",
+      "category": "one of the ISSUE CATEGORIES, or 'Other'",
+      "category_other_description": "string or null",
+      "section_rule": "string",
+      "financial_year": "YYYY-YY or null",
+      "tax_period": "MMM-YYYY to MMM-YYYY or null",
+      "allegation_summary": "3-5 lines plain language",
+      "department_basis": "string",
+      "documents_requested": ["string"],
+      "calculation_method": "string or null",
+      "amounts": {
+        "igst":        {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+        "cgst":        {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+        "sgst_utgst":  {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+        "cess":        {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null}
+      },
+      "issue_total_as_stated": "number or null (only if the document states it)",
+      "source_text": "original wording of the amount line(s)",
+      "source_ref": "Page X, Para Y",
+      "confidence": "high | medium | low"
+    }
+  ],
+  "totals_as_stated": {
+    "igst":       {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+    "cgst":       {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+    "sgst_utgst": {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+    "cess":       {"tax": null, "interest": null, "penalty": null, "late_fee": null, "others": null},
+    "grand_total": null,
+    "source_text": "string or null",
+    "source_ref": "string or null"
+  },
+  "action_points": {
+    "reply_due_date": "DD-MM-YYYY or null",
+    "reply_period_text": "as written, e.g. 'within 30 days of receipt'",
+    "reply_form": "DRC-06 / ASMT-11 / REG-18 / RFD-09 / other / null",
+    "personal_hearing": {
+      "offered": "true | false | null",
+      "date": "DD-MM-YYYY or null",
+      "time": "string or null",
+      "venue": "string or null",
+      "vc_link": "string or null"
+    },
+    "payment_option": {
+      "description": "string or null",
+      "form": "e.g. DRC-03 or null",
+      "due_date_or_period": "string or null",
+      "penalty_benefit": "string or null"
+    },
+    "documents_to_submit": ["string"],
+    "appeal": {
+      "applicable": "true | false",
+      "deadline_text": "string or null",
+      "deadline_date": "DD-MM-YYYY or null",
+      "disputed_tax": "number or null",
+      "pre_deposit_amount": "number or null",
+      "pre_deposit_basis": "string or null",
+      "computed": "true | false"
+    },
+    "other_actions": [
+      {"action": "string", "due_date": "DD-MM-YYYY or null", "source_ref": "string"}
+    ]
+  },
+  "limitation_dates": {
+    "financial_years": ["YYYY-YY"],
+    "notice_date": "DD-MM-YYYY or null",
+    "scn_date": "DD-MM-YYYY or null",
+    "order_date": "DD-MM-YYYY or null",
+    "note": "dates only - do not decide limitation"
+  },
+  "red_flags": [
+    {"flag": "short label", "observation": "what was observed", "source_ref": "string or null"}
+  ],
+  "discrepancies": [
+    {"description": "string", "table_value": "string or null", "narrative_value": "string or null", "source_ref": "string"}
+  ]
+}
