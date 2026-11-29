@@ -1,4 +1,16 @@
-# GST Notice Extractor
+# GST Notice Extractor (AI)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![JSON Schema](https://img.shields.io/badge/JSON%20Schema-000000?style=flat-square)
+
+> Upload a GST notice or order (DRC-01, ASMT-10, SCN...) and get every detail as structured data: issues, head-wise tax/interest/penalty, deadlines and red flags.
+
+## Highlights
+- LLM extraction against a strict JSON schema, works on scanned PDFs too
+- Arithmetic and compliance checks run in code, not trusted to the model
+- Export to an 8-sheet Excel workbook or JSON
+
+---
+
 
 Upload a GST notice/order PDF and get back every detail the extraction prompt asks for:
 the document type, taxpayer, officer, each issue with head-wise Tax/Interest/Penalty/Late fee,
